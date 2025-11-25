@@ -1,0 +1,5 @@
+{
+  "name": "AutoSKU Architect",
+  "description": "Una herramienta inteligente de codificación de inventario que convierte descripciones de artículos en códigos SKU estrictos de 10 caracteres utilizando Gemini AI.",
+  "requestFramePermissions": []
+}
